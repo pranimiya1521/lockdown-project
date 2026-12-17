@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+matplotlib
+numba
+epyestim      # only needed for 04_r_estimation_lag.py
